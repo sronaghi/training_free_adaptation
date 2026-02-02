@@ -3,9 +3,9 @@ import torch
 import pandas as pd
 from transformers import AutoTokenizer
 
-# CSV_PATH = "/share/pi/ema2016/users/sronaghi/proxy_tuning/results/medhelm/proxy_tuning_qwen330b_mellama13bchat_llama13bbase_10_logprobs_20_20251201_072401/proxy_tuning_qwen330b_mellama13bchat_llama13bbase_10_logprobs_20_20251201_072401.csv"  # your csv
-CSV_PATH = "/share/pi/ema2016/users/sronaghi/proxy_tuning/results/medhelm/proxy_tuning_qwen330b_mellama13bchat_llama13bbase_10_logprobs_20_20251201_072707/proxy_tuning_qwen330b_mellama13bchat_llama13bbase_10_logprobs_20_20251201_072707.csv"
-BASE_MODEL_PATH = "/share/pi/ema2016/models/Qwen3-30B-A3B-Instruct-2507"  # qwen base
+
+CSV_PATH = ""
+BASE_MODEL_PATH = ""  # qwen base
 
 df = pd.read_csv(CSV_PATH)
 
@@ -69,7 +69,7 @@ for _, row in df.iterrows():
         )
 
 changes_df = pd.DataFrame(rows)
-changes_df.to_csv("/share/pi/ema2016/users/sronaghi/capt_token_changes_mtsp_12_6.csv", index=False)
+changes_df.to_csv("", index=False)
 print("Saved per-token CAPT analysis to capt_token_changes.csv")
 
 # Fraction of tokens changed
@@ -105,7 +105,7 @@ from transformers import AutoTokenizer
 
 # Load tokenizer used for the base model
 tok = AutoTokenizer.from_pretrained(
-    "/share/pi/ema2016/models/Qwen3-30B-A3B-Instruct-2507",
+    "",
     use_fast=True
 )
 
