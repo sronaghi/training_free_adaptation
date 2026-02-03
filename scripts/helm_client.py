@@ -68,11 +68,11 @@ import torch
 from typing import Optional
 from datetime import datetime
 
-sys.path.insert(0, "/share/pi/ema2016/users/sronaghi/proxy_tuning")
+sys.path.insert(0, "/proxy_tuning")
 
 from any_model import load_any_model
 
-LOCAL_RESULTS_DIR = "/share/pi/ema2016/users/sronaghi/proxy_tuning/results/medhelm"
+LOCAL_RESULTS_DIR = "/proxy_tuning/results/medhelm"
 
 
 def ensure_dir(d):
