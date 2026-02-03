@@ -12,14 +12,14 @@ import time
 
 
 MODEL_PATHS = {
-    "llama-70b-chat": "/share/pi/ema2016/models/meta-llama/Llama-2-70b-chat-hf",
-    "llama-7b-chat": "/share/pi/ema2016/models/meta-llama/Llama-2-7b-chat-hf",
-    "llama-7b-base": "/share/pi/ema2016/models/meta-llama/Llama-2-7b-hf",
-    "llama-13b-base": "/share/pi/ema2016/models/meta-llama/Llama-2-13b-hf",
-    "mellama-13b-chat": "/share/pi/ema2016/models/me-llama/MeLLaMA-13B-chat",
-    "mellama-13b-base": "/share/pi/ema2016/models/me-llama/MeLLaMA-13B", 
-    "mellama-70b-chat": "/share/pi/ema2016/models/me-llama/MeLLaMA-70B-chat",    
-    "qwen3-30b": "/share/pi/ema2016/models/Qwen3-30B-A3B-Instruct-2507", 
+    "llama-70b-chat": "/meta-llama/Llama-2-70b-chat-hf",
+    "llama-7b-chat": "/meta-llama/Llama-2-7b-chat-hf",
+    "llama-7b-base": "/meta-llama/Llama-2-7b-hf",
+    "llama-13b-base": "/meta-llama/Llama-2-13b-hf",
+    "mellama-13b-chat": "/me-llama/MeLLaMA-13B-chat",
+    "mellama-13b-base": "/me-llama/MeLLaMA-13B", 
+    "mellama-70b-chat": "/me-llama/MeLLaMA-70B-chat",    
+    "qwen3-30b": "/models/Qwen3-30B-A3B-Instruct-2507", 
 }
 
 def dt(label, t_prev):
