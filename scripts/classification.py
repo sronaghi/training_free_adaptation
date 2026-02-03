@@ -9,10 +9,10 @@ from any_model import load_any_model
 
 
 DATASET_PATHS = {
-    "mednli": "/share/pi/ema2016/users/sronaghi/proxy_tuning/datasets/mednli/test_reason_first.jsonl",
-    "mtsample_specialty": "/share/pi/ema2016/users/sronaghi/proxy_tuning/datasets/mtsample_specialty/test_reason_first.jsonl",
-    "fall_event_extraction": "/share/pi/ema2016/users/sronaghi/proxy_tuning/datasets/fall_event_extraction/test_reason_first.jsonl",
-    "clip": "/share/pi/ema2016/users/sronaghi/proxy_tuning/datasets/clip/test_reason_first.jsonl",
+    "mednli": "/datasets/mednli/test_reason_first.jsonl",
+    "mtsample_specialty": "/datasets/mtsample_specialty/test_reason_first.jsonl",
+    "fall_event_extraction": "/datasets/fall_event_extraction/test_reason_first.jsonl",
+    "clip": "/datasets/clip/test_reason_first.jsonl",
 }
 
 LABELS = {
@@ -23,7 +23,7 @@ LABELS = {
     
 }
 
-LOCAL_RESULTS_DIR = "/share/pi/ema2016/users/sronaghi/proxy_tuning/results"
+LOCAL_RESULTS_DIR = "/proxy_tuning/results"
 
 
 def ensure_dir(d):
